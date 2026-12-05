@@ -184,7 +184,7 @@ body {
 }
 
 .hero-title {
-  font-family: 'Rye', serif; font-size: clamp(3rem, 10vw, 8rem);
+  font-family: 'Rye', serif; font-size: clamp(3rem, 10vw, 6rem);
   color: var(--parchment); letter-spacing: 12px;
   text-shadow: 
     0 0 40px rgba(212,168,75,0.3),
